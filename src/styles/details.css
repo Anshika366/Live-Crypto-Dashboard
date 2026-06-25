@@ -1,0 +1,50 @@
+.details-card{
+    max-width:800px;
+    margin:40px auto;
+    background:#1f2937;
+    padding:30px;
+    border-radius:10px;
+}
+
+.details-card img{
+    width:90px;
+    display:block;
+    margin:0 auto 20px;
+}
+
+.details-card h1{
+    text-align:center;
+    color:#f59e0b;
+}
+
+.details-card h2{
+    text-align:center;
+    color:#8b5cf6;
+}
+
+.stats{
+    display:flex;
+    gap:15px;
+    margin-top:30px;
+}
+
+.stats div{
+    flex:1;
+    background:#111827;
+    padding:15px;
+    border-radius:8px;
+    text-align:center;
+}
+
+button{
+    background:#8b5cf6;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#7c3aed;
+}
